@@ -1,0 +1,21 @@
+node_modules/
+cloudflare-worker/node_modules/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+accounts_*.txt
+account_token.txt
+mail_credentials.txt
+
+config.json
+config.local.json
+.env
+.env.*
+
+# Local Cloudflare deployment config may contain real KV namespace IDs/domains
+cloudflare-worker/wrangler.toml
+
+*.log

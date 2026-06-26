@@ -1,0 +1,20 @@
+name = "grok-temp-mail-worker"
+main = "src/index.js"
+compatibility_date = "2026-06-09"
+workers_dev = true
+
+# Copy this file to wrangler.toml, then run: npm run kv:create
+# Fill the KV namespace id from the command output into the id field below.
+[[kv_namespaces]]
+binding = "MAILBOX"
+id = "YOUR_KV_NAMESPACE_ID"
+
+[vars]
+# Comma-separated domains already configured for Cloudflare Email Routing.
+MAIL_DOMAINS = "example.com"
+ADDRESS_TTL_SECONDS = "86400"
+MESSAGE_TTL_SECONDS = "3600"
+
+# Admin endpoints and JWT signing use secrets. Do not commit their values.
+# npx wrangler secret put JWT_SECRET
+# npx wrangler secret put ADMIN_PASSWORD
